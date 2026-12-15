@@ -104,11 +104,11 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 ## Exam Preparation
 
 - [Cambridge English Qualifications](https://www.cambridgeenglish.org/exams-and-tests/qualifications/preparation/) - Provides sample tests and vocabulary lists for paper and digital English exams by level.
-- [DUO Inburgeren](https://www.inburgeren.nl/en/taking-the-integration-exam/practicing.jsp) - Links to Dutch integration practice exams for A2 and state exam materials for B1 and B2.
 - [Dutch Exams](https://dutchexams.com/) - Offers timed Dutch practice tests for A1 and A2 integration exams and B1 Nt2 skills.
 - [HSK Mock](https://www.hskmock.com/) - Provides practice tests for the Chinese HSK and youth YCT exams.
 - [IELTS Preparation](https://ielts.org/take-a-test/preparation-resources) - Collects IELTS practice tests, webinars, and preparation resources from the test organizers.
 - [NT2 TaalMenu](https://nt2taalmenu.nl/) - Organizes Dutch exercises by level with sections for integration and state exam preparation.
+- [Staatsexamens Nt2](https://www.staatsexamensnt2.nl/voorbereiden/examens-oefenen) - Links to the official Dutch state exam practice environment and walkthroughs for reading, listening, writing and speaking.
 
 ## Contributing
 
