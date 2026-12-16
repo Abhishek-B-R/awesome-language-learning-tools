@@ -68,6 +68,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 - [ELSA Speak](https://elsaspeak.com/en) - Analyzes spoken English and gives pronunciation feedback on individual sounds.
 - [Hear Dutch Here](https://www.heardutchhere.net/) - Pairs recordings of Dutch words, phrases, and longer passages with English translations.
+- [Parle Français](https://getparle.app/app/) - Lets beginner French learners watch a subtitled dialogue, replay a line, and record and review their own reply on iPhone or iPad.
 - [RhinoSpike](https://rhinospike.com/) - Lets you request a native speaker’s recording of a text and record passages for other learners.
 - [Speak](https://www.speak.com/) - Runs spoken role-plays with an AI tutor that gives feedback on your responses.
 - [Speechling](https://speechling.com/) - Sends your spoken recordings to coaches for feedback on pronunciation, rhythm, and intonation.
