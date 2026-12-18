@@ -5,6 +5,8 @@
 
 Choose a tool for the skill you want to practice, from recognizing new words in a podcast to rehearsing an answer for a language exam. Look for the language and level you need in the linked course or exam guide.
 
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
 > **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-language-learning-tools/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
 
 ## Find a tool
@@ -63,7 +65,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [italki](https://www.italki.com/en) - Lets you compare language teachers and book individual lessons or group courses.
 - [Lingoda](https://www.lingoda.com/en/) - Groups live online language classes by proficiency level from beginner to advanced.
 - [Preply](https://preply.com/) - Lets you compare tutor profiles, schedules, and rates before booking a trial lesson.
-- [Tandem](https://tandem.net/en) - Supports voice notes and video calls with language partners and includes correction tools in chat.
+- [Tandem](https://play.google.com/store/apps/details?id=net.tandem) - Supports voice notes and video calls with language partners and includes correction tools in chat.
 
 ## Speaking & Pronunciation
 
