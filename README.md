@@ -64,7 +64,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [italki](https://www.italki.com/en) - Lets you compare language teachers and book individual lessons or group courses.
 - [Lingoda](https://www.lingoda.com/en/) - Groups live online language classes by proficiency level from beginner to advanced.
 - [Preply](https://preply.com/) - Lets you compare tutor profiles, schedules, and rates before booking a trial lesson.
-- [Tandem](https://tandem.net/en) - Supports voice notes and video calls with language partners and includes correction tools in chat.
+- [Tandem](https://play.google.com/store/apps/details?id=net.tandem) - Supports voice notes and video calls with language partners and includes correction tools in chat.
 
 ## Speaking & Pronunciation
 
