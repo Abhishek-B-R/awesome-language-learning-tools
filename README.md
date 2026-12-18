@@ -51,6 +51,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Anki](https://apps.ankiweb.net/) - Schedules flashcard reviews based on recall and lets you add sound or images to each card.
 - [Clozemaster](https://www.clozemaster.com/) - Asks you to supply missing words in complete sentences to practice vocabulary in context.
 - [Drops](https://languagedrops.com/) - Uses illustrated word games to practice vocabulary by topic.
+- [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) - Decodes 88 authentic Japanese tea packaging kanji terms (prefectures, cultivars, harvest flushes, JAS seals, and Reiwa era dates) with kana, romaji, and a companion daily reading quiz.
 - [jpdb](https://jpdb.io/) - Pairs vocabulary decks from Japanese novels and shows with lessons on the kanji in each word.
 - [Skritter](https://skritter.com/) - Lets you practice writing Chinese characters and Japanese kanji stroke by stroke.
 - [WaniKani](https://www.wanikani.com/) - Uses memory aids and spaced reviews to teach Japanese kanji and vocabulary.
