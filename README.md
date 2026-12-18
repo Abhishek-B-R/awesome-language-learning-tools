@@ -5,6 +5,8 @@
 
 Choose a tool for the skill you want to practice, from recognizing new words in a podcast to rehearsing an answer for a language exam. Look for the language and level you need in the linked course or exam guide.
 
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
 > **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-language-learning-tools/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
 
 ## Find a tool
@@ -51,6 +53,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Anki](https://apps.ankiweb.net/) - Schedules flashcard reviews based on recall and lets you add sound or images to each card.
 - [Clozemaster](https://www.clozemaster.com/) - Asks you to supply missing words in complete sentences to practice vocabulary in context.
 - [Drops](https://languagedrops.com/) - Uses illustrated word games to practice vocabulary by topic.
+- [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) - Decodes 88 authentic Japanese tea packaging kanji terms (prefectures, cultivars, harvest flushes, JAS seals, and Reiwa era dates) with kana, romaji, and a companion daily reading quiz.
 - [jpdb](https://jpdb.io/) - Pairs vocabulary decks from Japanese novels and shows with lessons on the kanji in each word.
 - [Skritter](https://skritter.com/) - Lets you practice writing Chinese characters and Japanese kanji stroke by stroke.
 - [WaniKani](https://www.wanikani.com/) - Uses memory aids and spaced reviews to teach Japanese kanji and vocabulary.
@@ -62,7 +65,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [italki](https://www.italki.com/en) - Lets you compare language teachers and book individual lessons or group courses.
 - [Lingoda](https://www.lingoda.com/en/) - Groups live online language classes by proficiency level from beginner to advanced.
 - [Preply](https://preply.com/) - Lets you compare tutor profiles, schedules, and rates before booking a trial lesson.
-- [Tandem](https://tandem.net/en) - Supports voice notes and video calls with language partners and includes correction tools in chat.
+- [Tandem](https://play.google.com/store/apps/details?id=net.tandem) - Supports voice notes and video calls with language partners and includes correction tools in chat.
 
 ## Speaking & Pronunciation
 
