@@ -5,6 +5,8 @@
 
 Choose a tool for the skill you want to practice, from recognizing new words in a podcast to rehearsing an answer for a language exam. Look for the language and level you need in the linked course or exam guide.
 
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
 > **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-language-learning-tools/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
 
 ## Find a tool
