@@ -57,6 +57,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [jpdb](https://jpdb.io/) - Pairs vocabulary decks from Japanese novels and shows with lessons on the kanji in each word.
 - [Skritter](https://skritter.com/) - Lets you practice writing Chinese characters and Japanese kanji stroke by stroke.
 - [WaniKani](https://www.wanikani.com/) - Uses memory aids and spaced reviews to teach Japanese kanji and vocabulary.
+- [Yapkin](https://yapkin.app/language-learning-chrome-extension) - Saves words from web pages as flashcards with their meaning and original sentence, using a Chrome extension for six languages.
 
 ## Tutors & Language Exchange
 
