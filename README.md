@@ -45,6 +45,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Learning Arabic by Al Jazeera](https://learning.aljazeera.net/en) - Uses news stories at different levels to teach Arabic vocabulary and grammar.
 - [Norwegian on the Web](https://www.ntnu.edu/now) - Follows students and staff in Norway through short texts with audio you can replay sentence by sentence.
 - [Practice Portuguese](https://www.practiceportuguese.com/) - Pairs European Portuguese dialogues and podcasts with study notes.
+- [Saam](https://saamfluent.com/) - Teaches spoken Thai through short lessons with audio and a tone-marked reading guide, then asks for each phrase again days later.
 - [Talk To Me In Korean](https://courses.talktomeinkorean.com/) - Combines guided Korean lessons with stories and speaking practice.
 - [TV5MONDE Learn French](https://apprendre.tv5monde.com/en) - Pairs French television clips with comprehension exercises organized by level.
 
@@ -57,6 +58,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [jpdb](https://jpdb.io/) - Pairs vocabulary decks from Japanese novels and shows with lessons on the kanji in each word.
 - [Skritter](https://skritter.com/) - Lets you practice writing Chinese characters and Japanese kanji stroke by stroke.
 - [WaniKani](https://www.wanikani.com/) - Uses memory aids and spaced reviews to teach Japanese kanji and vocabulary.
+- [Yapkin](https://yapkin.app/language-learning-chrome-extension) - Saves words from web pages as flashcards with their meaning and original sentence, using a Chrome extension for six languages.
 
 ## Tutors & Language Exchange
 
